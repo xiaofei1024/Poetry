@@ -1,0 +1,9 @@
+/* 
+  InfoPlist.strings
+  Poetry
+  
+  Localized Info.plist strings
+*/
+
+CFBundleDisplayName = "Poetry Appreciation";
+

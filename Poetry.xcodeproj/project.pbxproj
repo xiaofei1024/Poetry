@@ -22,6 +22,14 @@
 		41C8E14E1ED3FC3F00E1ACE7 /* PoetryKind.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C8E14B1ED3FC3F00E1ACE7 /* PoetryKind.swift */; };
 		41C8E14F1ED3FC3F00E1ACE7 /* PoetryDBManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C8E14C1ED3FC3F00E1ACE7 /* PoetryDBManager.swift */; };
 		41C8E1521ED3FCF200E1ACE7 /* UIViewEx.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C8E1511ED3FCF200E1ACE7 /* UIViewEx.swift */; };
+		41C8E1531ED3FCF200E1ACE8 /* LocalizationHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C8E1521ED3FCF200E1ACE8 /* LocalizationHelper.swift */; };
+		41C8E1541ED3FCF200E1ACE9 /* WebViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C8E1531ED3FCF200E1ACE9 /* WebViewController.swift */; };
+		41C8E1551ED3FCF200E1ACEA /* BackgroundVideoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C8E1561ED3FCF200E1ACEA /* BackgroundVideoView.swift */; };
+		41C8E1581ED3FCF200E1ACEB /* BackgroundVideoManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41C8E1571ED3FCF200E1ACEB /* BackgroundVideoManager.swift */; };
+		6EAFCC892F0B6427003AECFD /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 6EAFCC852F0B6427003AECFD /* InfoPlist.strings */; };
+		6EAFCC8A2F0B6427003AECFD /* Localizable.strings in Resources */ = {isa = PBXBuildFile; fileRef = 6EAFCC862F0B6427003AECFD /* Localizable.strings */; };
+		6EAFCC932F0B6933003AECFD /* poetry_media_landscape.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 6EAFCC912F0B6933003AECFD /* poetry_media_landscape.mp4 */; };
+		6EAFCC942F0B6933003AECFD /* poetry_media_portrait.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 6EAFCC922F0B6933003AECFD /* poetry_media_portrait.mp4 */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -31,7 +39,6 @@
 		413F0E311ED4064D00587A6A /* PoetryListViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PoetryListViewController.swift; sourceTree = "<group>"; };
 		413F0E321ED4064D00587A6A /* PoetryDetailViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PoetryDetailViewController.swift; sourceTree = "<group>"; };
 		4174F9BF1ED408F900694961 /* Poetry.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; path = Poetry.bundle; sourceTree = "<group>"; };
-		418F732D1FDF5084005559D4 /* JSPatchPlatform.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = JSPatchPlatform.framework; sourceTree = "<group>"; };
 		418F732F1FDF50AC005559D4 /* libz.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libz.tbd; path = usr/lib/libz.tbd; sourceTree = SDKROOT; };
 		41C8E10A1ED3C75700E1ACE7 /* Poetry.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Poetry.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		41C8E10D1ED3C75700E1ACE7 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
@@ -44,7 +51,19 @@
 		41C8E14B1ED3FC3F00E1ACE7 /* PoetryKind.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PoetryKind.swift; sourceTree = "<group>"; };
 		41C8E14C1ED3FC3F00E1ACE7 /* PoetryDBManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PoetryDBManager.swift; sourceTree = "<group>"; };
 		41C8E1511ED3FCF200E1ACE7 /* UIViewEx.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UIViewEx.swift; sourceTree = "<group>"; };
+		41C8E1521ED3FCF200E1ACE8 /* LocalizationHelper.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LocalizationHelper.swift; sourceTree = "<group>"; };
+		41C8E1531ED3FCF200E1ACE9 /* WebViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = WebViewController.swift; sourceTree = "<group>"; };
+		41C8E1561ED3FCF200E1ACEA /* BackgroundVideoView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BackgroundVideoView.swift; sourceTree = "<group>"; };
+		41C8E1571ED3FCF200E1ACEB /* BackgroundVideoManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BackgroundVideoManager.swift; sourceTree = "<group>"; };
 		6E72E4D425B1524600EAC842 /* Poetry.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Poetry.entitlements; sourceTree = "<group>"; };
+		6EAFCC872F0B6427003AECFD /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		6EAFCC882F0B6427003AECFD /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/Localizable.strings; sourceTree = "<group>"; };
+		6EAFCC8B2F0B643C003AECFD /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		6EAFCC8C2F0B643C003AECFD /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		6EAFCC8D2F0B6447003AECFD /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		6EAFCC8E2F0B6447003AECFD /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/Localizable.strings"; sourceTree = "<group>"; };
+		6EAFCC912F0B6933003AECFD /* poetry_media_landscape.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = poetry_media_landscape.mp4; sourceTree = "<group>"; };
+		6EAFCC922F0B6933003AECFD /* poetry_media_portrait.mp4 */ = {isa = PBXFileReference; lastKnownFileType = file; path = poetry_media_portrait.mp4; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -63,6 +82,8 @@
 		4174F9BE1ED408ED00694961 /* Resource */ = {
 			isa = PBXGroup;
 			children = (
+				6EAFCC912F0B6933003AECFD /* poetry_media_landscape.mp4 */,
+				6EAFCC922F0B6933003AECFD /* poetry_media_portrait.mp4 */,
 				4174F9BF1ED408F900694961 /* Poetry.bundle */,
 			);
 			path = Resource;
@@ -88,6 +109,8 @@
 		41C8E10C1ED3C75700E1ACE7 /* Poetry */ = {
 			isa = PBXGroup;
 			children = (
+				6EAFCC852F0B6427003AECFD /* InfoPlist.strings */,
+				6EAFCC862F0B6427003AECFD /* Localizable.strings */,
 				6E72E4D425B1524600EAC842 /* Poetry.entitlements */,
 				41C8E12D1ED3C89A00E1ACE7 /* Controller */,
 				41C8E1311ED3C89A00E1ACE7 /* View */,
@@ -110,6 +133,7 @@
 				413F0E311ED4064D00587A6A /* PoetryListViewController.swift */,
 				413F0E321ED4064D00587A6A /* PoetryDetailViewController.swift */,
 				4118F7A51EF8B266009137DC /* AboutViewController.swift */,
+				41C8E1531ED3FCF200E1ACE9 /* WebViewController.swift */,
 			);
 			path = Controller;
 			sourceTree = "<group>";
@@ -118,6 +142,7 @@
 			isa = PBXGroup;
 			children = (
 				413F0E2E1ED4064600587A6A /* Poetry.storyboard */,
+				41C8E1561ED3FCF200E1ACEA /* BackgroundVideoView.swift */,
 			);
 			path = View;
 			sourceTree = "<group>";
@@ -136,7 +161,6 @@
 			isa = PBXGroup;
 			children = (
 				418F732F1FDF50AC005559D4 /* libz.tbd */,
-				418F732D1FDF5084005559D4 /* JSPatchPlatform.framework */,
 				41C8E13F1ED3C99B00E1ACE7 /* libsqlite3.0.tbd */,
 			);
 			name = Frameworks;
@@ -146,6 +170,8 @@
 			isa = PBXGroup;
 			children = (
 				41C8E1511ED3FCF200E1ACE7 /* UIViewEx.swift */,
+				41C8E1521ED3FCF200E1ACE8 /* LocalizationHelper.swift */,
+				41C8E1571ED3FCF200E1ACEB /* BackgroundVideoManager.swift */,
 			);
 			path = Util;
 			sourceTree = "<group>";
@@ -189,12 +215,16 @@
 			};
 			buildConfigurationList = 41C8E1051ED3C75700E1ACE7 /* Build configuration list for PBXProject "Poetry" */;
 			compatibilityVersion = "Xcode 3.2";
-			developmentRegion = English;
+			developmentRegion = "zh-Hans";
 			hasScannedForEncodings = 0;
 			knownRegions = (
-				English,
+				"zh-Hans",
 				en,
+				"zh-Hant",
 				Base,
+				"en 2",
+				"zh-Hans 2",
+				"zh-Hant 2",
 			);
 			mainGroup = 41C8E1011ED3C75700E1ACE7;
 			productRefGroup = 41C8E10B1ED3C75700E1ACE7 /* Products */;
@@ -213,7 +243,11 @@
 			files = (
 				4174F9C01ED408F900694961 /* Poetry.bundle in Resources */,
 				41C8E1181ED3C75700E1ACE7 /* LaunchScreen.storyboard in Resources */,
+				6EAFCC932F0B6933003AECFD /* poetry_media_landscape.mp4 in Resources */,
+				6EAFCC942F0B6933003AECFD /* poetry_media_portrait.mp4 in Resources */,
 				41C8E1151ED3C75700E1ACE7 /* Assets.xcassets in Resources */,
+				6EAFCC892F0B6427003AECFD /* InfoPlist.strings in Resources */,
+				6EAFCC8A2F0B6427003AECFD /* Localizable.strings in Resources */,
 				413F0E2F1ED4064600587A6A /* Poetry.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -229,11 +263,15 @@
 				41C8E14F1ED3FC3F00E1ACE7 /* PoetryDBManager.swift in Sources */,
 				41C8E14E1ED3FC3F00E1ACE7 /* PoetryKind.swift in Sources */,
 				4118F7A61EF8B266009137DC /* AboutViewController.swift in Sources */,
+				41C8E1541ED3FCF200E1ACE9 /* WebViewController.swift in Sources */,
+				41C8E1551ED3FCF200E1ACEA /* BackgroundVideoView.swift in Sources */,
 				413F0E331ED4064D00587A6A /* PoetryMainViewController.swift in Sources */,
 				413F0E341ED4064D00587A6A /* PoetryListViewController.swift in Sources */,
 				41C8E10E1ED3C75700E1ACE7 /* AppDelegate.swift in Sources */,
 				41C8E14D1ED3FC3F00E1ACE7 /* Poetry.swift in Sources */,
 				41C8E1521ED3FCF200E1ACE7 /* UIViewEx.swift in Sources */,
+				41C8E1531ED3FCF200E1ACE8 /* LocalizationHelper.swift in Sources */,
+				41C8E1581ED3FCF200E1ACEB /* BackgroundVideoManager.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -246,6 +284,26 @@
 				41C8E1171ED3C75700E1ACE7 /* Base */,
 			);
 			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		6EAFCC852F0B6427003AECFD /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6EAFCC872F0B6427003AECFD /* en */,
+				6EAFCC8B2F0B643C003AECFD /* zh-Hans */,
+				6EAFCC8D2F0B6447003AECFD /* zh-Hant */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		6EAFCC862F0B6427003AECFD /* Localizable.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6EAFCC882F0B6427003AECFD /* en */,
+				6EAFCC8C2F0B643C003AECFD /* zh-Hans */,
+				6EAFCC8E2F0B6447003AECFD /* zh-Hant */,
+			);
+			name = Localizable.strings;
 			sourceTree = "<group>";
 		};
 /* End PBXVariantGroup section */
@@ -300,13 +358,13 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.3;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_EXPORT_DECL = "";
 			};
@@ -355,11 +413,11 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.3;
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_EXPORT_DECL = "";
@@ -371,16 +429,17 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = Poetry/Poetry.entitlements;
-				CURRENT_PROJECT_VERSION = 12;
+				CURRENT_PROJECT_VERSION = 15;
 				DEVELOPMENT_TEAM = UD5YK4KV23;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)",
 				);
 				INFOPLIST_FILE = Poetry/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.2.2;
+				MARKETING_VERSION = 1.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.shepherd.Poetry;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OBJC_BRIDGING_HEADER = "${PROJECT_NAME}/Poetry-Bridging-Heade.h";
@@ -395,16 +454,17 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = Poetry/Poetry.entitlements;
-				CURRENT_PROJECT_VERSION = 12;
+				CURRENT_PROJECT_VERSION = 15;
 				DEVELOPMENT_TEAM = UD5YK4KV23;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
 					"$(PROJECT_DIR)",
 				);
 				INFOPLIST_FILE = Poetry/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 1.2.2;
+				MARKETING_VERSION = 1.3.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.shepherd.Poetry;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_OBJC_BRIDGING_HEADER = "${PROJECT_NAME}/Poetry-Bridging-Heade.h";

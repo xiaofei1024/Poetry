@@ -1,0 +1,51 @@
+/* 
+  Localizable.strings
+  Poetry
+  
+  Created for localization support.
+*/
+
+// App Name
+"app.name" = "Poetry Appreciation";
+
+// Navigation
+"nav.title" = "Poetry Appreciation";
+"nav.about" = "About";
+
+// Buttons
+"button.speech" = "Speak";
+"button.stop" = "Stop";
+"button.read" = "Read";
+"button.confirm" = "Confirm";
+"button.cancel" = "Cancel";
+"button.close" = "Close";
+
+// Alerts
+"alert.warning" = "Warning";
+"alert.delete.message" = "This action cannot be undone";
+"alert.delete.success" = "%@ has been removed";
+"alert.operation.failed" = "Operation failed";
+
+// About Page
+"about.app.name" = "Poetry Appreciation";
+"about.app.description" = "Inheriting Chinese poetry culture, appreciating the beauty of classical poetry";
+"about.version" = "Version";
+"about.contact" = "Contact Us";
+"about.email" = "Email";
+"about.website" = "Official Website";
+"about.legal" = "Legal Information";
+"about.user.agreement" = "User Agreement";
+"about.privacy.policy" = "Privacy Policy";
+"about.icp" = "ICP License";
+"about.icp.number" = "鄂ICP备2025105368号";
+"about.copyright" = "© 2026 Poetry Appreciation. All rights reserved.";
+"about.contact.email" = "wood1024@qq.com";
+"about.contact.website" = "poetry.callwire.online";
+
+// Placeholder (for Storyboard)
+"placeholder.poetry.kind" = "Five-Character Ancient Poetry";
+"placeholder.title" = "Title";
+"placeholder.author" = "Author";
+"placeholder.content" = "When shall I reach the top and hold all mountains in a single glance";
+"placeholder.comment" = "Comment";
+

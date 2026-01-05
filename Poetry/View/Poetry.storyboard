@@ -89,8 +89,8 @@
                             <constraint firstItem="Xdm-V6-Lhg" firstAttribute="leading" secondItem="yVu-pR-o4o" secondAttribute="leading" id="rDU-ct-MMv"/>
                         </constraints>
                     </view>
-                    <navigationItem key="navigationItem" title="诗词鉴赏" id="ukZ-gL-TUN">
-                        <barButtonItem key="leftBarButtonItem" title="About" id="duN-fd-jwa">
+                    <navigationItem key="navigationItem" title="nav.title" id="ukZ-gL-TUN">
+                        <barButtonItem key="leftBarButtonItem" title="nav.about" id="duN-fd-jwa">
                             <connections>
                                 <segue destination="W9G-YB-8lU" kind="show" id="sKY-9v-ZZ6"/>
                             </connections>
@@ -107,7 +107,7 @@
         <!--关于-->
         <scene sceneID="bn2-0H-j2a">
             <objects>
-                <viewController title="关于" id="W9G-YB-8lU" customClass="AboutViewController" customModule="Poetry" customModuleProvider="target" sceneMemberID="viewController">
+                <viewController title="nav.about" id="W9G-YB-8lU" customClass="AboutViewController" customModule="Poetry" customModuleProvider="target" sceneMemberID="viewController">
                     <layoutGuides>
                         <viewControllerLayoutGuide type="top" id="IhT-s6-k16"/>
                         <viewControllerLayoutGuide type="bottom" id="glg-LL-9vX"/>
@@ -116,34 +116,38 @@
                         <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" editable="NO" textAlignment="natural" translatesAutoresizingMaskIntoConstraints="NO" id="TLN-d1-LFx">
-                                <rect key="frame" x="10" y="54" width="355" height="603"/>
-                                <color key="backgroundColor" systemColor="systemBackgroundColor"/>
-                                <string key="text">隐私政策 
-https://woodtechblog.tk/static/poetry/privacy.html
-
-如您发现使用问题请联系woodtengfei@gmail.com 谢谢！</string>
-                                <color key="textColor" red="0.20000000000000001" green="0.20000000000000001" blue="0.20000000000000001" alpha="1" colorSpace="calibratedRGB"/>
-                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
-                                <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
-                                <dataDetectorType key="dataDetectorTypes" link="YES" address="YES"/>
-                            </textView>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="SCV-AB-001">
+                                <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="CNT-VW-001">
+                                        <rect key="frame" x="0.0" y="0.0" width="375" height="1000"/>
+                                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                                    </view>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="CNT-VW-001" firstAttribute="top" secondItem="SCV-AB-001" secondAttribute="top" id="CNT-TOP"/>
+                                    <constraint firstItem="CNT-VW-001" firstAttribute="leading" secondItem="SCV-AB-001" secondAttribute="leading" id="CNT-LEAD"/>
+                                    <constraint firstAttribute="trailing" secondItem="CNT-VW-001" secondAttribute="trailing" id="CNT-TRAIL"/>
+                                    <constraint firstAttribute="bottom" secondItem="CNT-VW-001" secondAttribute="bottom" id="CNT-BOTTOM"/>
+                                    <constraint firstItem="CNT-VW-001" firstAttribute="width" secondItem="SCV-AB-001" secondAttribute="width" id="CNT-WIDTH"/>
+                                    <constraint firstItem="CNT-VW-001" firstAttribute="height" secondItem="SCV-AB-001" secondAttribute="height" priority="250" id="CNT-HEIGHT"/>
+                                </constraints>
+                            </scrollView>
                         </subviews>
                         <color key="backgroundColor" white="1" alpha="1" colorSpace="calibratedWhite"/>
                         <constraints>
-                            <constraint firstItem="TLN-d1-LFx" firstAttribute="leading" secondItem="3FR-Zf-RbJ" secondAttribute="leading" constant="10" id="DgL-rB-ACY"/>
-                            <constraint firstAttribute="trailing" secondItem="TLN-d1-LFx" secondAttribute="trailing" constant="10" id="EsT-ns-QLX"/>
-                            <constraint firstItem="TLN-d1-LFx" firstAttribute="top" secondItem="IhT-s6-k16" secondAttribute="bottom" constant="10" id="ISD-FL-6St"/>
-                            <constraint firstItem="glg-LL-9vX" firstAttribute="top" secondItem="TLN-d1-LFx" secondAttribute="bottom" constant="10" id="Zqb-L2-v90"/>
+                            <constraint firstItem="SCV-AB-001" firstAttribute="top" secondItem="IhT-s6-k16" secondAttribute="bottom" id="SCV-TOP"/>
+                            <constraint firstItem="SCV-AB-001" firstAttribute="leading" secondItem="3FR-Zf-RbJ" secondAttribute="leading" id="SCV-LEAD"/>
+                            <constraint firstAttribute="trailing" secondItem="SCV-AB-001" secondAttribute="trailing" id="SCV-TRAIL"/>
+                            <constraint firstItem="glg-LL-9vX" firstAttribute="top" secondItem="SCV-AB-001" secondAttribute="bottom" id="SCV-BOTTOM"/>
                         </constraints>
                     </view>
+                    <connections>
+                        <outlet property="contentView" destination="CNT-VW-001" id="OUT-CNT"/>
+                        <outlet property="scrollView" destination="SCV-AB-001" id="OUT-SCV"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="lBk-uU-fNY" userLabel="First Responder" sceneMemberID="firstResponder"/>
-                <tapGestureRecognizer id="YjJ-gO-UNl">
-                    <connections>
-                        <action selector="mail:" destination="W9G-YB-8lU" id="hed-Ns-tKU"/>
-                    </connections>
-                </tapGestureRecognizer>
             </objects>
             <point key="canvasLocation" x="745" y="904"/>
         </scene>

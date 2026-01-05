@@ -23,10 +23,20 @@ extension UIView {
         label.textColor = UIColor.white
         label.font = UIFont.systemFont(ofSize: 14)
         
-        let frameW = self.frame.width
-        let frameH = self.frame.height
+        // 使用bounds而不是frame，并考虑安全区域
+        let frameW = self.bounds.width
+        let frameH = self.bounds.height
         label.preferredMaxLayoutWidth = frameW - 60
-        let size = label.text!.boundingRect(with: CGSize(width: frameW - 60, height: CGFloat(MAXFLOAT)), options: .usesLineFragmentOrigin, attributes: [.font: label.font], context: nil).size
+        
+        // 使用更现代的文本尺寸计算方法
+        let attributes: [NSAttributedString.Key: Any] = [.font: label.font!]
+        let size = (message as NSString).boundingRect(
+            with: CGSize(width: frameW - 60, height: CGFloat.greatestFiniteMagnitude),
+            options: [.usesLineFragmentOrigin, .usesFontLeading],
+            attributes: attributes,
+            context: nil
+        ).size
+        
         label.frame = CGRect(x: (frameW - size.width - 20) * 0.5, y: (frameH - size.height - 25) * 0.5 - 20, width: size.width + 20, height: size.height + 25)
         
         self.addSubview(label)

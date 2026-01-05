@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="17506" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" launchScreen="YES" useTraitCollections="YES" colorMatched="YES" initialViewController="01J-lp-oVM">
     <device id="retina4_7" orientation="portrait" appearance="light"/>
     <dependencies>
         <deployment identifier="iOS"/>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="17505"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
     <scenes>
@@ -22,11 +22,19 @@
                             <imageView userInteractionEnabled="NO" contentMode="scaleToFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="loading" translatesAutoresizingMaskIntoConstraints="NO" id="D3Q-q0-N6P">
                                 <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                             </imageView>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="© 2026 诗词鉴赏. 保留所有权利." textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="rOZ-m9-CHb">
+                                <rect key="frame" x="99" y="632" width="177" height="15"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                                <color key="textColor" white="0.33333333333333331" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
                         </subviews>
                         <color key="backgroundColor" red="1" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
                         <constraints>
                             <constraint firstAttribute="bottom" secondItem="D3Q-q0-N6P" secondAttribute="bottom" id="0ku-dr-Rd4"/>
+                            <constraint firstItem="xb3-aO-Qok" firstAttribute="top" secondItem="rOZ-m9-CHb" secondAttribute="bottom" constant="20" id="7xw-q6-RAn"/>
                             <constraint firstItem="D3Q-q0-N6P" firstAttribute="top" secondItem="Ze5-6b-2t3" secondAttribute="top" id="FBe-zE-eDl"/>
+                            <constraint firstItem="rOZ-m9-CHb" firstAttribute="centerX" secondItem="D3Q-q0-N6P" secondAttribute="centerX" id="ImR-Rw-87e"/>
                             <constraint firstItem="D3Q-q0-N6P" firstAttribute="leading" secondItem="Ze5-6b-2t3" secondAttribute="leading" id="nhB-dg-Pvm"/>
                             <constraint firstAttribute="trailing" secondItem="D3Q-q0-N6P" secondAttribute="trailing" id="owV-eF-vfk"/>
                         </constraints>

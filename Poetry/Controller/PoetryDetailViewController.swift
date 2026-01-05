@@ -27,22 +27,55 @@ class PoetryDetailViewController: UIViewController, AVSpeechSynthesizerDelegate,
     }()
     var speechItem: UIBarButtonItem!
     
+    // 背景视频视图
+    private var backgroundVideoView: BackgroundVideoView?
     
     override func viewDidLoad() {
         super.viewDidLoad()
         
-        view.backgroundColor = UIColor(patternImage: UIImage(named: "poetry_background")!)
+        // 设置背景视频
+        setupBackgroundVideo()
+        
+        view.backgroundColor = UIColor.clear
         tableView.backgroundColor = UIColor.clear
         self.title = poetry.title
         
         // 添加朗诵按钮
-        speechItem = UIBarButtonItem(title: "朗诵", style: .plain, target: self, action: #selector(speechPoetry(_:)))
+        speechItem = UIBarButtonItem(title: "button.speech".localized, style: .plain, target: self, action: #selector(speechPoetry(_:)))
         self.navigationItem.rightBarButtonItem = speechItem
         
     }
     
+    override func viewWillAppear(_ animated: Bool) {
+        super.viewWillAppear(animated)
+        // 确保视频视图在视图层级中
+        if backgroundVideoView?.superview != view {
+            setupBackgroundVideo()
+        }
+        // 页面出现时恢复视频
+        BackgroundVideoManager.shared.resume()
+    }
+    
+    override func viewWillDisappear(_ animated: Bool) {
+        super.viewWillDisappear(animated)
+        // 页面消失时暂停视频（记住位置）
+        BackgroundVideoManager.shared.pause()
+        if speech.isSpeaking {
+            speech.stopSpeaking(at: .immediate)
+        }
+    }
+    
+    private func setupBackgroundVideo() {
+        // 使用共享的视频视图并添加到当前视图
+        BackgroundVideoManager.shared.addToView(view)
+        backgroundVideoView = BackgroundVideoManager.shared.getVideoView()
+        
+        // 恢复播放
+        BackgroundVideoManager.shared.resume()
+    }
+    
     override func viewDidDisappear(_ animated: Bool) {
-        super.viewDidDisappear(true)
+        super.viewDidDisappear(animated)
         if speech.isSpeaking {
             speech.stopSpeaking(at: .immediate)
         }
@@ -60,15 +93,15 @@ class PoetryDetailViewController: UIViewController, AVSpeechSynthesizerDelegate,
     
     // MARK: - AVSpeechSynthesizerDelegate
     func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didStart utterance: AVSpeechUtterance) {
-        speechItem.title = "停止"
+        speechItem.title = "button.stop".localized
     }
     
     func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didFinish utterance: AVSpeechUtterance) {
-        speechItem.title = "朗读"
+        speechItem.title = "button.read".localized
     }
     
     func speechSynthesizer(_ synthesizer: AVSpeechSynthesizer, didCancel utterance: AVSpeechUtterance) {
-        speechItem.title = "朗读"
+        speechItem.title = "button.read".localized
     }
     
     // MARK: - UITableViewDataSource

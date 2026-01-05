@@ -1,0 +1,32 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #8B4513;
+  --secondary-color: #D4AF37;
+  --accent-color: #CD853F;
+  --text-dark: #2C1810;
+  --text-light: #5C4033;
+  --bg-light: #F5F5DC;
+  --bg-paper: #FFF8DC;
+  --border-color: #D2B48C;
+  --shadow: rgba(0, 0, 0, 0.1);
+}
+
+body {
+  font-family: 'Noto Serif SC', serif;
+  color: var(--text-dark);
+  background: linear-gradient(135deg, #f5f5dc 0%, #fff8dc 100%);
+  min-height: 100vh;
+  line-height: 1.8;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+

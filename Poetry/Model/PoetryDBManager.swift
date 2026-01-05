@@ -112,11 +112,7 @@ class PoetryDBManager: NSObject {
                 
                 sqlite3_finalize(stmt)
             }
-            if #available(iOS 8.2, *) {
-                sqlite3_close_v2(db)
-            } else {
-                sqlite3_close(db)
-            }
+            sqlite3_close_v2(db)
         }
         return poetries
     }
@@ -136,11 +132,7 @@ class PoetryDBManager: NSObject {
 
                 sqlite3_finalize(stmt)
             }
-            if #available(iOS 8.2, *) {
-                sqlite3_close_v2(db)
-            } else {
-                sqlite3_close(db)
-            }
+            sqlite3_close_v2(db)
         }
         return flag
     }
@@ -160,11 +152,7 @@ class PoetryDBManager: NSObject {
                 
                 sqlite3_finalize(stmt)
             }
-            if #available(iOS 8.2, *) {
-                sqlite3_close_v2(db)
-            } else {
-                sqlite3_close(db)
-            }
+            sqlite3_close_v2(db)
         }
         return flag
     }

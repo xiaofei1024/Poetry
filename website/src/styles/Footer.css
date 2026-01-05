@@ -1,0 +1,92 @@
+.footer {
+  background: linear-gradient(135deg, var(--text-dark) 0%, var(--primary-color) 100%);
+  color: var(--bg-paper);
+  margin-top: 4rem;
+  border-top: 3px solid var(--secondary-color);
+  box-shadow: 0 -4px 20px var(--shadow);
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 2rem 1.5rem;
+}
+
+.footer-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+.footer-section h3 {
+  font-family: 'Ma Shan Zheng', cursive;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: var(--secondary-color);
+  font-weight: 400;
+}
+
+.footer-section p {
+  margin: 0.8rem 0;
+  line-height: 1.8;
+  opacity: 0.9;
+}
+
+.footer-section a {
+  color: var(--bg-paper);
+  text-decoration: none;
+  transition: color 0.3s ease;
+  border-bottom: 1px solid transparent;
+}
+
+.footer-section a:hover {
+  color: var(--secondary-color);
+  border-bottom-color: var(--secondary-color);
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  opacity: 0.8;
+}
+
+.footer-bottom p {
+  margin: 0.5rem 0;
+}
+
+.icp {
+  font-size: 0.9rem;
+  opacity: 0.7;
+}
+
+.icp-link {
+  color: var(--bg-paper);
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border-bottom: 1px solid transparent;
+  cursor: pointer;
+}
+
+.icp-link:hover {
+  color: var(--secondary-color);
+  border-bottom-color: var(--secondary-color);
+  opacity: 1;
+}
+
+@media (max-width: 768px) {
+  .footer-container {
+    padding: 2rem 1rem 1rem;
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .footer-section h3 {
+    font-size: 1.3rem;
+  }
+}
+

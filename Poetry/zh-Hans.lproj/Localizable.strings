@@ -1,0 +1,51 @@
+/* 
+  Localizable.strings
+  Poetry
+  
+  Created for localization support.
+*/
+
+// App Name
+"app.name" = "诗词鉴赏";
+
+// Navigation
+"nav.title" = "诗词鉴赏";
+"nav.about" = "关于";
+
+// Buttons
+"button.speech" = "朗诵";
+"button.stop" = "停止";
+"button.read" = "朗读";
+"button.confirm" = "确定";
+"button.cancel" = "取消";
+"button.close" = "关闭";
+
+// Alerts
+"alert.warning" = "温馨提示";
+"alert.delete.message" = "删除后将不可恢复";
+"alert.delete.success" = "%@ 已被移除";
+"alert.operation.failed" = "操作失败";
+
+// About Page
+"about.app.name" = "诗词鉴赏";
+"about.app.description" = "传承中华诗词文化，品味古典诗词之美";
+"about.version" = "版本";
+"about.contact" = "联系我们";
+"about.email" = "邮箱";
+"about.website" = "官方网站";
+"about.legal" = "法律信息";
+"about.user.agreement" = "用户协议";
+"about.privacy.policy" = "隐私政策";
+"about.icp" = "备案号";
+"about.icp.number" = "鄂ICP备2025105368号";
+"about.copyright" = "© 2026 诗词鉴赏. 保留所有权利.";
+"about.contact.email" = "wood1024@qq.com";
+"about.contact.website" = "poetry.callwire.online";
+
+// Placeholder (for Storyboard)
+"placeholder.poetry.kind" = "五言古诗";
+"placeholder.title" = "标题";
+"placeholder.author" = "作者";
+"placeholder.content" = "会当凌绝顶，一览众山小";
+"placeholder.comment" = "注释";
+

@@ -1,0 +1,51 @@
+/* 
+  Localizable.strings
+  Poetry
+  
+  Created for localization support.
+*/
+
+// App Name
+"app.name" = "詩詞鑑賞";
+
+// Navigation
+"nav.title" = "詩詞鑑賞";
+"nav.about" = "關於";
+
+// Buttons
+"button.speech" = "朗誦";
+"button.stop" = "停止";
+"button.read" = "朗讀";
+"button.confirm" = "確定";
+"button.cancel" = "取消";
+"button.close" = "關閉";
+
+// Alerts
+"alert.warning" = "溫馨提示";
+"alert.delete.message" = "刪除後將不可恢復";
+"alert.delete.success" = "%@ 已被移除";
+"alert.operation.failed" = "操作失敗";
+
+// About Page
+"about.app.name" = "詩詞鑑賞";
+"about.app.description" = "傳承中華詩詞文化，品味古典詩詞之美";
+"about.version" = "版本";
+"about.contact" = "聯繫我們";
+"about.email" = "郵箱";
+"about.website" = "官方網站";
+"about.legal" = "法律信息";
+"about.user.agreement" = "用戶協議";
+"about.privacy.policy" = "隱私政策";
+"about.icp" = "備案號";
+"about.icp.number" = "鄂ICP備2025105368號";
+"about.copyright" = "© 2026 詩詞鑑賞. 保留所有權利.";
+"about.contact.email" = "wood1024@qq.com";
+"about.contact.website" = "poetry.callwire.online";
+
+// Placeholder (for Storyboard)
+"placeholder.poetry.kind" = "五言古詩";
+"placeholder.title" = "標題";
+"placeholder.author" = "作者";
+"placeholder.content" = "會當凌絕頂，一覽眾山小";
+"placeholder.comment" = "註釋";
+

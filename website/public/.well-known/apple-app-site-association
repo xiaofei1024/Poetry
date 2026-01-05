@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "UD5YK4KV23.com.shepherd.Poetry",
+        "paths": [
+          "*",
+          "/",
+          "/user-agreement",
+          "/privacy-policy"
+        ]
+      }
+    ]
+  }
+}
